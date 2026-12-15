@@ -1,6 +1,6 @@
 {
   "id": "orchard",
-  "version": 2,
+  "version": 3,
   "files": [
     {
       "name": "orchard_puzzle.heic",
@@ -9,8 +9,8 @@
     },
     {
       "name": "orchard.scene.json",
-      "sha256": "7fb6c2a837952fc1356644b2cab5c396f4c578e290761f000866c3a9183db2c0",
-      "bytes": 13956
+      "sha256": "9f03121dc4e1aa80bf4d1e100a40d6e5234d1d691cf659dbd368404510600f7a",
+      "bytes": 14081
     },
     {
       "name": "orchard_sidebar_left.png",

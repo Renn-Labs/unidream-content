@@ -1,0 +1,26 @@
+{
+  "id": "track",
+  "version": 3,
+  "files": [
+    {
+      "name": "track_puzzle.heic",
+      "sha256": "7cc4dffb42fed237be0e6a4a7326dec1c7fffa0f5a6df291c5b1267cea173cb1",
+      "bytes": 829862
+    },
+    {
+      "name": "track.scene.json",
+      "sha256": "9dd10b45d2022a64ca55dd03b48489ff040d57248853bd9bfef62f51931e0c45",
+      "bytes": 9131
+    },
+    {
+      "name": "track_sidebar_left.png",
+      "sha256": "9db1ecec085ae7b04897b5e223fb724c620d57b3220bce9569d2d997d7436c2c",
+      "bytes": 220513
+    },
+    {
+      "name": "track_sidebar_right.png",
+      "sha256": "4ccc1dd6bee3993dde9a31f7501ef78bb1bafecebecb5b08ab2cc8a47acfd3ce",
+      "bytes": 275766
+    }
+  ]
+}

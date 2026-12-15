@@ -1,0 +1,26 @@
+{
+  "id": "waterpark",
+  "version": 3,
+  "files": [
+    {
+      "name": "waterpark_puzzle.heic",
+      "sha256": "ab2202ddacc600c5dc988a5526d7f1e04dcd44ce1bef11ec452e292126738f7e",
+      "bytes": 956014
+    },
+    {
+      "name": "waterpark.scene.json",
+      "sha256": "0d1d537a2eca76514953fe7cf413dcb3952f336c4f994e2229a83913db69d26b",
+      "bytes": 9563
+    },
+    {
+      "name": "waterpark_sidebar_left.png",
+      "sha256": "403c5286eb956eeba55ee45efd8297c0a8f53ed1eb6d0c0ccbcd87f80a99a6fe",
+      "bytes": 281778
+    },
+    {
+      "name": "waterpark_sidebar_right.png",
+      "sha256": "ade0746279fe1e4306ec6c9ca19f3da873407d481cf5a38e73a9008c3b2a490f",
+      "bytes": 269394
+    }
+  ]
+}

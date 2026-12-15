@@ -1,0 +1,598 @@
+{
+  "schema": 2,
+  "id": "track",
+  "title": "Track",
+  "description": "Race around the track with speedy unicorns and find the balls, crystals and friends hiding everywhere!",
+  "image": {
+    "file": "track_puzzle.heic",
+    "width": 2045,
+    "height": 1584,
+    "sha256": "7cc4dffb42fed237be0e6a4a7326dec1c7fffa0f5a6df291c5b1267cea173cb1"
+  },
+  "targets": [
+    {
+      "id": "antwithbinoculars",
+      "name": "Ant with Binoculars",
+      "kind": "object",
+      "boxes": [
+        [
+          613,
+          621,
+          36,
+          51
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          214,
+          196,
+          408,
+          51
+        ]
+      }
+    },
+    {
+      "id": "basketball",
+      "name": "Basketball",
+      "kind": "object",
+      "boxes": [
+        [
+          463,
+          253,
+          30,
+          41
+        ],
+        [
+          96,
+          328,
+          32,
+          43
+        ],
+        [
+          774,
+          672,
+          35,
+          46
+        ],
+        [
+          163,
+          949,
+          35,
+          45
+        ]
+      ],
+      "need": 4,
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          307,
+          903,
+          401,
+          74
+        ]
+      }
+    },
+    {
+      "id": "beachball",
+      "name": "Beach Ball",
+      "kind": "object",
+      "boxes": [
+        [
+          645,
+          360,
+          37,
+          48
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          313,
+          37,
+          379,
+          48
+        ]
+      }
+    },
+    {
+      "id": "bluecrystals",
+      "name": "Blue Crystals",
+      "kind": "object",
+      "boxes": [
+        [
+          104,
+          928,
+          42,
+          49
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          303,
+          270,
+          433,
+          48
+        ]
+      }
+    },
+    {
+      "id": "breeze",
+      "name": "Breeze",
+      "kind": "character",
+      "boxes": [
+        [
+          15,
+          16,
+          51,
+          66
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          244,
+          431,
+          522,
+          92
+        ]
+      }
+    },
+    {
+      "id": "crab",
+      "name": "Crab",
+      "kind": "object",
+      "boxes": [
+        [
+          702,
+          313,
+          35,
+          51
+        ]
+      ],
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          327,
+          570,
+          356,
+          51
+        ]
+      }
+    },
+    {
+      "id": "daisy",
+      "name": "Daisy",
+      "kind": "object",
+      "boxes": [
+        [
+          972,
+          460,
+          28,
+          49
+        ],
+        [
+          36,
+          738,
+          28,
+          20
+        ]
+      ],
+      "need": 1,
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          317,
+          428,
+          396,
+          51
+        ]
+      }
+    },
+    {
+      "id": "dash",
+      "name": "Dash",
+      "kind": "character",
+      "boxes": [
+        [
+          510,
+          15,
+          80,
+          62
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          139,
+          544,
+          761,
+          79
+        ]
+      }
+    },
+    {
+      "id": "ember",
+      "name": "Ember",
+      "kind": "character",
+      "boxes": [
+        [
+          720,
+          15,
+          56,
+          76
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          234,
+          756,
+          577,
+          101
+        ]
+      }
+    },
+    {
+      "id": "football",
+      "name": "Football",
+      "kind": "object",
+      "boxes": [
+        [
+          228,
+          13,
+          32,
+          30
+        ],
+        [
+          10,
+          237,
+          34,
+          31
+        ],
+        [
+          775,
+          485,
+          33,
+          31
+        ],
+        [
+          701,
+          686,
+          34,
+          31
+        ],
+        [
+          434,
+          467,
+          24,
+          20
+        ]
+      ],
+      "need": 4,
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          302,
+          821,
+          406,
+          65
+        ]
+      }
+    },
+    {
+      "id": "hummingbird",
+      "name": "Hummingbird",
+      "kind": "object",
+      "boxes": [
+        [
+          832,
+          586,
+          54,
+          58
+        ]
+      ],
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          238,
+          154,
+          539,
+          57
+        ]
+      }
+    },
+    {
+      "id": "orangebird",
+      "name": "Orange Bird",
+      "kind": "object",
+      "boxes": [
+        [
+          101,
+          521,
+          49,
+          53
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          224,
+          115,
+          502,
+          54
+        ]
+      }
+    },
+    {
+      "id": "purplecrystals",
+      "name": "Purple Crystals",
+      "kind": "object",
+      "boxes": [
+        [
+          958,
+          848,
+          35,
+          48
+        ]
+      ],
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          347,
+          224,
+          351,
+          53
+        ]
+      }
+    },
+    {
+      "id": "rainbowrush",
+      "name": "Rainbow Rush",
+      "kind": "character",
+      "boxes": [
+        [
+          512,
+          80,
+          58,
+          87
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          139,
+          872,
+          737,
+          97
+        ]
+      }
+    },
+    {
+      "id": "scoreboard",
+      "name": "Scoreboard",
+      "kind": "object",
+      "boxes": [
+        [
+          625,
+          820,
+          67,
+          76
+        ]
+      ],
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          277,
+          351,
+          475,
+          62
+        ]
+      }
+    },
+    {
+      "id": "scout",
+      "name": "Scout",
+      "kind": "character",
+      "boxes": [
+        [
+          117,
+          615,
+          47,
+          68
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          239,
+          640,
+          567,
+          98
+        ]
+      }
+    },
+    {
+      "id": "shovel",
+      "name": "Shovel",
+      "kind": "object",
+      "boxes": [
+        [
+          670,
+          413,
+          23,
+          45
+        ]
+      ],
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          366,
+          497,
+          278,
+          52
+        ]
+      }
+    },
+    {
+      "id": "singingflower",
+      "name": "Singing Flower",
+      "kind": "object",
+      "boxes": [
+        [
+          38,
+          859,
+          51,
+          88
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          284,
+          341,
+          482,
+          75
+        ]
+      }
+    },
+    {
+      "id": "crystal",
+      "name": "Single Crystal",
+      "kind": "object",
+      "boxes": [
+        [
+          104,
+          16,
+          17,
+          46
+        ]
+      ],
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          381,
+          84,
+          233,
+          56
+        ]
+      }
+    },
+    {
+      "id": "soccerball",
+      "name": "Soccer Ball",
+      "kind": "object",
+      "boxes": [
+        [
+          566,
+          423,
+          29,
+          37
+        ],
+        [
+          651,
+          594,
+          27,
+          38
+        ],
+        [
+          849,
+          751,
+          24,
+          30
+        ],
+        [
+          322,
+          946,
+          29,
+          38
+        ]
+      ],
+      "need": 4,
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          307,
+          636,
+          401,
+          75
+        ]
+      }
+    },
+    {
+      "id": "starfish",
+      "name": "Starfish",
+      "kind": "object",
+      "boxes": [
+        [
+          722,
+          370,
+          33,
+          40
+        ]
+      ],
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          312,
+          294,
+          346,
+          41
+        ]
+      }
+    },
+    {
+      "id": "tennisball",
+      "name": "Tennis Ball",
+      "kind": "object",
+      "boxes": [
+        [
+          609,
+          243,
+          20,
+          27
+        ],
+        [
+          575,
+          485,
+          21,
+          26
+        ],
+        [
+          511,
+          674,
+          27,
+          34
+        ],
+        [
+          920,
+          729,
+          20,
+          27
+        ]
+      ],
+      "need": 4,
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          307,
+          732,
+          401,
+          68
+        ]
+      }
+    }
+  ],
+  "source": {
+    "authoredBy": "studio",
+    "authoredAt": "2026-12-15",
+    "sceneId": "3x0P-3EB29AvyoKvRC-R7",
+    "imageVersionId": "yLVImKZuRHmmYpLWpVH1c"
+  },
+  "approval": {
+    "status": "approved",
+    "approver": "unidream-qa",
+    "digest": "e5cc9bc8ab36e0cc4b39c0ee530cb2e75e2d8fc020d357547b81076902fe69d9"
+  }
+}

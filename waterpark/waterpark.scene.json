@@ -1,0 +1,620 @@
+{
+  "schema": 2,
+  "id": "waterpark",
+  "title": "Waterpark",
+  "description": "Splash, slide and float with the unicorns at the sunny water park, and find every hidden treasure!",
+  "image": {
+    "file": "waterpark_puzzle.heic",
+    "width": 2045,
+    "height": 1584,
+    "sha256": "ab2202ddacc600c5dc988a5526d7f1e04dcd44ce1bef11ec452e292126738f7e"
+  },
+  "targets": [
+    {
+      "id": "beachball",
+      "name": "Beach Ball",
+      "kind": "object",
+      "boxes": [
+        [
+          606,
+          201,
+          46,
+          50
+        ],
+        [
+          957,
+          229,
+          40,
+          53
+        ],
+        [
+          483,
+          512,
+          42,
+          55
+        ],
+        [
+          51,
+          433,
+          59,
+          82
+        ],
+        [
+          979,
+          961,
+          21,
+          34
+        ]
+      ],
+      "need": 3,
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          292,
+          904,
+          436,
+          76
+        ]
+      }
+    },
+    {
+      "id": "bubbles",
+      "name": "Bubbles",
+      "kind": "character",
+      "boxes": [
+        [
+          0,
+          201,
+          70,
+          67
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          254,
+          791,
+          532,
+          80
+        ]
+      }
+    },
+    {
+      "id": "cupcake",
+      "name": "Cupcake",
+      "kind": "object",
+      "boxes": [
+        [
+          467,
+          132,
+          21,
+          42
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          333,
+          277,
+          373,
+          53
+        ]
+      }
+    },
+    {
+      "id": "duckwithsunglasses",
+      "name": "Duck with Sunglasses",
+      "kind": "object",
+      "boxes": [
+        [
+          436,
+          431,
+          47,
+          57
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          318,
+          20,
+          393,
+          48
+        ]
+      }
+    },
+    {
+      "id": "flipflops",
+      "name": "Flip-Flops",
+      "kind": "object",
+      "boxes": [
+        [
+          209,
+          694,
+          47,
+          45
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          313,
+          147,
+          413,
+          50
+        ]
+      }
+    },
+    {
+      "id": "hotdog",
+      "name": "Hot Dog",
+      "kind": "object",
+      "boxes": [
+        [
+          344,
+          68,
+          30,
+          30
+        ]
+      ],
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          312,
+          711,
+          391,
+          44
+        ]
+      }
+    },
+    {
+      "id": "marisol",
+      "name": "Marisol",
+      "kind": "character",
+      "boxes": [
+        [
+          344,
+          489,
+          81,
+          111
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          279,
+          682,
+          472,
+          94
+        ]
+      }
+    },
+    {
+      "id": "starfish",
+      "name": "Orange Starfish",
+      "kind": "object",
+      "boxes": [
+        [
+          931,
+          751,
+          67,
+          71
+        ]
+      ],
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          188,
+          330,
+          624,
+          72
+        ]
+      }
+    },
+    {
+      "id": "pineapple",
+      "name": "Pineapple",
+      "kind": "object",
+      "boxes": [
+        [
+          874,
+          740,
+          43,
+          63
+        ],
+        [
+          231,
+          92,
+          16,
+          28
+        ],
+        [
+          948,
+          95,
+          17,
+          30
+        ]
+      ],
+      "need": 1,
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          292,
+          84,
+          431,
+          69
+        ]
+      }
+    },
+    {
+      "id": "popsicle",
+      "name": "Popsicle",
+      "kind": "object",
+      "boxes": [
+        [
+          431,
+          122,
+          33,
+          40
+        ],
+        [
+          665,
+          857,
+          13,
+          36
+        ]
+      ],
+      "need": 1,
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          391,
+          554,
+          233,
+          64
+        ]
+      }
+    },
+    {
+      "id": "purpleboombox",
+      "name": "Purple Boombox",
+      "kind": "object",
+      "boxes": [
+        [
+          820,
+          95,
+          44,
+          52
+        ]
+      ],
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          203,
+          836,
+          614,
+          52
+        ]
+      }
+    },
+    {
+      "id": "rainbowmonocle",
+      "name": "Rainbow Monocle",
+      "kind": "object",
+      "boxes": [
+        [
+          1,
+          660,
+          43,
+          66
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          294,
+          459,
+          452,
+          93
+        ]
+      }
+    },
+    {
+      "id": "rubberduck",
+      "name": "Rubber Duck",
+      "kind": "object",
+      "boxes": [
+        [
+          918,
+          477,
+          45,
+          42
+        ],
+        [
+          382,
+          447,
+          51,
+          30
+        ],
+        [
+          228,
+          273,
+          29,
+          44
+        ],
+        [
+          309,
+          439,
+          20,
+          24
+        ]
+      ],
+      "need": 1,
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          238,
+          771,
+          470,
+          46
+        ]
+      }
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "kind": "character",
+      "boxes": [
+        [
+          507,
+          269,
+          61,
+          112
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          303,
+          342,
+          423,
+          104
+        ]
+      }
+    },
+    {
+      "id": "singingseashell",
+      "name": "Singing Seashell",
+      "kind": "character",
+      "boxes": [
+        [
+          72,
+          561,
+          44,
+          84
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          299,
+          568,
+          437,
+          100
+        ]
+      }
+    },
+    {
+      "id": "sparkle",
+      "name": "Sparkle",
+      "kind": "character",
+      "boxes": [
+        [
+          150,
+          747,
+          73,
+          84
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          254,
+          887,
+          532,
+          95
+        ]
+      }
+    },
+    {
+      "id": "swimtrunks",
+      "name": "Swim Trunks",
+      "kind": "object",
+      "boxes": [
+        [
+          711,
+          422,
+          52,
+          56
+        ],
+        [
+          263,
+          170,
+          26,
+          16
+        ],
+        [
+          244,
+          794,
+          26,
+          20
+        ],
+        [
+          302,
+          835,
+          19,
+          20
+        ],
+        [
+          348,
+          186,
+          24,
+          22
+        ]
+      ],
+      "need": 1,
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          238,
+          418,
+          534,
+          54
+        ]
+      }
+    },
+    {
+      "id": "tanboombox",
+      "name": "Tan Boombox",
+      "kind": "object",
+      "boxes": [
+        [
+          763,
+          212,
+          49,
+          47
+        ]
+      ],
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          233,
+          489,
+          549,
+          50
+        ]
+      }
+    },
+    {
+      "id": "treasurechest",
+      "name": "Treasure Chest",
+      "kind": "object",
+      "boxes": [
+        [
+          259,
+          655,
+          61,
+          73
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          274,
+          83,
+          492,
+          52
+        ]
+      }
+    },
+    {
+      "id": "treasuremap",
+      "name": "Treasure Map",
+      "kind": "object",
+      "boxes": [
+        [
+          912,
+          937,
+          65,
+          62
+        ]
+      ],
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          193,
+          242,
+          629,
+          72
+        ]
+      }
+    },
+    {
+      "id": "turtlewithgoggles",
+      "name": "Turtle with Goggles",
+      "kind": "object",
+      "boxes": [
+        [
+          780,
+          558,
+          59,
+          54
+        ]
+      ],
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          223,
+          169,
+          609,
+          56
+        ]
+      }
+    },
+    {
+      "id": "turtlewithsunglasses",
+      "name": "Turtle with Sunglasses",
+      "kind": "object",
+      "boxes": [
+        [
+          769,
+          87,
+          48,
+          63
+        ]
+      ],
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          223,
+          634,
+          569,
+          61
+        ]
+      }
+    },
+    {
+      "id": "starwithsunglasses",
+      "name": "Yellow Star",
+      "kind": "object",
+      "boxes": [
+        [
+          719,
+          231,
+          41,
+          51
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          299,
+          208,
+          442,
+          57
+        ]
+      }
+    }
+  ],
+  "source": {
+    "authoredBy": "studio",
+    "authoredAt": "2026-12-15",
+    "sceneId": "M8NSGFFzla_Vs7gbhoibU",
+    "imageVersionId": "7wtIEmc-yOKyMtwz9ulPR"
+  },
+  "approval": {
+    "status": "approved",
+    "approver": "unidream-qa",
+    "digest": "1135183e5d32ed2aaa74619dce67755d30238cc9e1f273be3852641e5f72de82"
+  }
+}

@@ -2,6 +2,7 @@
   "schema": 2,
   "id": "orchard",
   "title": "Orchard",
+  "description": "Pick apples, pears and oranges with the unicorns, and find every friend hiding in the orchard!",
   "image": {
     "file": "orchard_puzzle.heic",
     "width": 2044,
