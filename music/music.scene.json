@@ -1,0 +1,578 @@
+{
+  "schema": 2,
+  "id": "music",
+  "title": "Music",
+  "description": "Dance, sing and play along at the unicorn music festival, and find every hidden treasure in the crowd!",
+  "image": {
+    "file": "music_puzzle.heic",
+    "width": 2046,
+    "height": 1584,
+    "sha256": "434e93a2ec362e13655742939b8981c8058a8831bfd6ab3f4d651327a32e2c54"
+  },
+  "targets": [
+    {
+      "id": "beachball",
+      "name": "Beach Ball",
+      "kind": "object",
+      "boxes": [
+        [
+          802,
+          407,
+          32,
+          42
+        ]
+      ],
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          299,
+          541,
+          427,
+          53
+        ]
+      }
+    },
+    {
+      "id": "breeze",
+      "name": "Breeze",
+      "kind": "character",
+      "boxes": [
+        [
+          435,
+          590,
+          51,
+          70
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          239,
+          532,
+          562,
+          78
+        ]
+      }
+    },
+    {
+      "id": "daisy",
+      "name": "Daisy",
+      "kind": "object",
+      "boxes": [
+        [
+          76,
+          812,
+          39,
+          48
+        ],
+        [
+          226,
+          828,
+          26,
+          26
+        ],
+        [
+          227,
+          420,
+          23,
+          24
+        ],
+        [
+          884,
+          979,
+          12,
+          13
+        ]
+      ],
+      "need": 1,
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          279,
+          20,
+          477,
+          63
+        ]
+      }
+    },
+    {
+      "id": "dash",
+      "name": "Dash",
+      "kind": "character",
+      "boxes": [
+        [
+          336,
+          227,
+          80,
+          63
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          129,
+          309,
+          781,
+          63
+        ]
+      }
+    },
+    {
+      "id": "doublenote",
+      "name": "Double Note",
+      "kind": "object",
+      "boxes": [
+        [
+          175,
+          691,
+          43,
+          50
+        ]
+      ],
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          279,
+          88,
+          457,
+          57
+        ]
+      }
+    },
+    {
+      "id": "ember",
+      "name": "Ember",
+      "kind": "character",
+      "boxes": [
+        [
+          785,
+          449,
+          67,
+          102
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          219,
+          744,
+          602,
+          84
+        ]
+      }
+    },
+    {
+      "id": "frisbee",
+      "name": "Frisbee",
+      "kind": "object",
+      "boxes": [
+        [
+          307,
+          473,
+          41,
+          33
+        ]
+      ],
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          244,
+          724,
+          527,
+          44
+        ]
+      }
+    },
+    {
+      "id": "guitar",
+      "name": "Guitar",
+      "kind": "object",
+      "boxes": [
+        [
+          158,
+          520,
+          73,
+          44
+        ],
+        [
+          30,
+          106,
+          54,
+          51
+        ],
+        [
+          85,
+          117,
+          61,
+          45
+        ],
+        [
+          79,
+          390,
+          61,
+          44
+        ],
+        [
+          746,
+          107,
+          70,
+          67
+        ],
+        [
+          839,
+          189,
+          66,
+          73
+        ],
+        [
+          667,
+          213,
+          34,
+          82
+        ],
+        [
+          950,
+          297,
+          46,
+          45
+        ],
+        [
+          36,
+          773,
+          14,
+          24
+        ],
+        [
+          967,
+          889,
+          16,
+          28
+        ],
+        [
+          930,
+          947,
+          27,
+          22
+        ],
+        [
+          219,
+          91,
+          37,
+          37
+        ]
+      ],
+      "need": 1,
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          199,
+          246,
+          642,
+          46
+        ]
+      }
+    },
+    {
+      "id": "juicepitcher",
+      "name": "Juice Pitcher",
+      "kind": "object",
+      "boxes": [
+        [
+          366,
+          699,
+          34,
+          52
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          299,
+          100,
+          437,
+          65
+        ]
+      }
+    },
+    {
+      "id": "kite",
+      "name": "Kite",
+      "kind": "object",
+      "boxes": [
+        [
+          475,
+          16,
+          28,
+          64
+        ]
+      ],
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          363,
+          352,
+          294,
+          82
+        ]
+      }
+    },
+    {
+      "id": "lightningbolt",
+      "name": "Lightning Bolt",
+      "kind": "object",
+      "boxes": [
+        [
+          56,
+          769,
+          16,
+          29
+        ],
+        [
+          950,
+          984,
+          10,
+          13
+        ]
+      ],
+      "need": 1,
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          363,
+          162,
+          294,
+          57
+        ]
+      }
+    },
+    {
+      "id": "molewithglasses",
+      "name": "Mole with Glasses",
+      "kind": "object",
+      "boxes": [
+        [
+          727,
+          718,
+          52,
+          53
+        ]
+      ],
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          219,
+          791,
+          587,
+          60
+        ]
+      }
+    },
+    {
+      "id": "musicnote",
+      "name": "Music Note",
+      "kind": "object",
+      "boxes": [
+        [
+          801,
+          54,
+          40,
+          45
+        ],
+        [
+          582,
+          567,
+          44,
+          49
+        ],
+        [
+          961,
+          666,
+          39,
+          51
+        ]
+      ],
+      "need": 3,
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          313,
+          874,
+          433,
+          67
+        ]
+      }
+    },
+    {
+      "id": "pinkballoon",
+      "name": "Pink Balloon",
+      "kind": "object",
+      "boxes": [
+        [
+          394,
+          19,
+          29,
+          45
+        ],
+        [
+          540,
+          35,
+          25,
+          34
+        ]
+      ],
+      "need": 1,
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          229,
+          616,
+          562,
+          86
+        ]
+      }
+    },
+    {
+      "id": "rainbowrush",
+      "name": "Rainbow Rush",
+      "kind": "character",
+      "boxes": [
+        [
+          418,
+          184,
+          68,
+          94
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          229,
+          870,
+          552,
+          81
+        ]
+      }
+    },
+    {
+      "id": "sassysunglasses",
+      "name": "Sassy Sunglasses",
+      "kind": "object",
+      "boxes": [
+        [
+          867,
+          859,
+          49,
+          22
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          209,
+          650,
+          592,
+          32
+        ]
+      }
+    },
+    {
+      "id": "scout",
+      "name": "Scout",
+      "kind": "character",
+      "boxes": [
+        [
+          224,
+          741,
+          56,
+          77
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          214,
+          411,
+          602,
+          81
+        ]
+      }
+    },
+    {
+      "id": "singingflower",
+      "name": "Singing Flower",
+      "kind": "object",
+      "boxes": [
+        [
+          764,
+          647,
+          48,
+          70
+        ]
+      ],
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          229,
+          243,
+          562,
+          86
+        ]
+      }
+    },
+    {
+      "id": "smilingstar",
+      "name": "Smiling Star",
+      "kind": "object",
+      "boxes": [
+        [
+          893,
+          58,
+          41,
+          48
+        ]
+      ],
+      "sidebar": {
+        "side": "left",
+        "rect": [
+          254,
+          457,
+          507,
+          61
+        ]
+      }
+    },
+    {
+      "id": "vinylrecord",
+      "name": "Vinyl Record",
+      "kind": "object",
+      "boxes": [
+        [
+          325,
+          520,
+          34,
+          34
+        ]
+      ],
+      "sidebar": {
+        "side": "right",
+        "rect": [
+          269,
+          182,
+          502,
+          47
+        ]
+      }
+    }
+  ],
+  "source": {
+    "authoredBy": "studio",
+    "authoredAt": "2026-12-15",
+    "sceneId": "ZDUqjClSyzF12L6_2Mni6",
+    "imageVersionId": "LL9dwUL-a-1XJbDtT5RSj"
+  },
+  "approval": {
+    "status": "approved",
+    "approver": "unidream-qa",
+    "digest": "6d7c0af8a666ed2fbd3c2ca2f2d9bce3ba2253b10ff289a0f43bc6a7bcfe8331"
+  }
+}

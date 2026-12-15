@@ -1,0 +1,26 @@
+{
+  "id": "music",
+  "version": 2,
+  "files": [
+    {
+      "name": "music_puzzle.heic",
+      "sha256": "434e93a2ec362e13655742939b8981c8058a8831bfd6ab3f4d651327a32e2c54",
+      "bytes": 983622
+    },
+    {
+      "name": "music.scene.json",
+      "sha256": "07079df69a9b7118e05c75f6a28b3572ecdf6143cf80305508db830ef3cdf9f4",
+      "bytes": 8790
+    },
+    {
+      "name": "music_sidebar_left.png",
+      "sha256": "825977c1c7b63e406aad02fcab87f9b9b2eee0f8fc27a7bf0082cb0773ae506f",
+      "bytes": 231931
+    },
+    {
+      "name": "music_sidebar_right.png",
+      "sha256": "b6026502c8ff92a9753ff686176f6af10de733459999ee845e3567b15e38b3f7",
+      "bytes": 324045
+    }
+  ]
+}
