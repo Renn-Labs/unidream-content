@@ -1,0 +1,26 @@
+{
+  "id": "orchard",
+  "version": 2,
+  "files": [
+    {
+      "name": "orchard_puzzle.heic",
+      "sha256": "c23d49634a1d490b889fc3e1dce851894488a175feb73dd234949f0469a973ed",
+      "bytes": 1045198
+    },
+    {
+      "name": "orchard.scene.json",
+      "sha256": "7fb6c2a837952fc1356644b2cab5c396f4c578e290761f000866c3a9183db2c0",
+      "bytes": 13956
+    },
+    {
+      "name": "orchard_sidebar_left.png",
+      "sha256": "27531e41bb6ffe8290ce470d513efcd4264e22a83682a4aac70789b5cb86a36d",
+      "bytes": 271235
+    },
+    {
+      "name": "orchard_sidebar_right.png",
+      "sha256": "412d8ecf88031e7e43c40e19140bb12b7d7f410a40b94aaf51f0ab58b5101fc7",
+      "bytes": 348911
+    }
+  ]
+}
